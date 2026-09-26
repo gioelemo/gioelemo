@@ -2,7 +2,7 @@
 
 AI engineer focused on **agentic LLM systems** — multi-agent orchestration, RAG,
 and the evaluation that makes them reliable. MSc in Computational Science &
-Engineering at ETH Zürich, currently a Research Assistant at the IDEAL Lab.
+Engineering at ETH Zürich, ex Research Assistant at the IDEAL Lab and currently working at BLP Digital.
 
 I'm most interested in the reliability side of agentic AI: making multi-agent
 systems behave consistently in the real world, not just in a demo.
@@ -23,8 +23,7 @@ Daily driver: Claude Code. Certified in Anthropic's *Introduction to MCP* and *A
 
 ### 🌱 Currently
 
-Extending EngiAI at the IDEAL Lab — exploring how agents stay reliable under
-non-deterministic model behavior.
+Working on Internal Tooling and FDE at BLP Digital
 
 ### 📫 Reach me
 
