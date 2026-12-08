@@ -9,7 +9,7 @@ systems behave consistently in the real world, not just in a demo.
 
 ### 🔧 Featured work
 
-- **[EngiAI](https://github.com/gioelemo/EngiAI-Public)** — Hierarchical multi-agent LLM
+- **[EngiAI](https://github.com/gioelemo/EngiAI)** — Hierarchical multi-agent LLM
   framework (LangGraph/LangChain) for engineering design: RAG, MCP, HPC orchestration,
   and an evaluation benchmark across multiple LLM backends. *Accepted to ASME IDETC/CIE 2026.*
 - **[prusa-mcp](https://github.com/gioelemo/prusa-mcp)** — A Model Context Protocol (MCP)
